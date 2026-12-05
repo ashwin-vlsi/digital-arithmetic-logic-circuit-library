@@ -1,0 +1,31 @@
+# Simulation executables and generated files
+simv
+simv.*
+csrc/
+ucli.key
+*.vpd
+*.vcd
+*.fsdb
+*.daidir/
+*.log
+
+# Synopsys generated files
+*.svf
+*.sdf
+*.sdc~
+*.mr
+*.pvl
+*.synopsys_dc.setup~
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Editor and IDE files
+.vscode/
+.idea/
